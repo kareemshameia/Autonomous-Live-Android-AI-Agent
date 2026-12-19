@@ -1,0 +1,6 @@
+{
+  "name": "SkyDroid",
+  "description": "Autonomous live Android AI agent with 1-2 FPS Set-of-Mark screen awareness, real-time voice steering, local safety guardrails, and a translucent Skydive-inspired text HUD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

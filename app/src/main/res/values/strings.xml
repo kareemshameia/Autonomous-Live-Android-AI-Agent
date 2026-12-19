@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">SkyDroid</string>
+    <string name="accessibility_service_description">SkyDroid reads interactive UI elements and executes user-approved taps, scrolls, and text input on your behalf. Screen data never leaves your device unless a live session is active and is automatically paused on secure or password screens.</string>
+    <string name="notification_channel_name">SkyDroid Live Agent</string>
+    <string name="notification_channel_description">Keeps microphone steering and 1-2 FPS screen awareness active while SkyDroid is running.</string>
+    <string name="notification_title_live">SkyDroid Live Session Active</string>
+    <string name="notification_text_live">1–2 FPS screen vision &amp; voice steering active. Tap HUD to stop.</string>
+    <string name="nav_deck">Live Deck</string>
+    <string name="nav_setup">Setup</string>
+    <string name="nav_settings">Settings</string>
+    <string name="action_start_live">Launch Live Agent</string>
+    <string name="action_stop_live">Stop Live Session</string>
+    <string name="action_launch_hud">Show HUD Overlay</string>
+    <string name="action_hide_hud">Hide HUD Overlay</string>
+    <string name="hud_confirm">Confirm</string>
+    <string name="hud_cancel">Cancel</string>
+    <string name="hud_resume">Resume</string>
+    <string name="hud_stop">Stop</string>
+    <string name="hud_input_placeholder">Type a command or speak…</string>
+    <string name="onboarding_title">Android 14–17 Setup</string>
+    <string name="settings_title">Brain &amp; Key Vault</string>
+    <string name="key_save">Encrypt &amp; Save</string>
+    <string name="key_test">Test Connection</string>
+    <string name="key_clear">Clear Key</string>
+</resources>
